@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">192.168.1.8</domain>
+    </domain-config>
+
+    <!-- Para cualquier IP de red local -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">192.168.1.0</domain>
+    </domain-config>
+
+    <!-- Permite cualquier IP local  -->
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
